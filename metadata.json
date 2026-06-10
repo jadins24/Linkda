@@ -1,0 +1,8 @@
+{
+  "name": "LinkDa",
+  "description": "Premium bio link and personal landing page platform for creators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
